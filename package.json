@@ -1,0 +1,24 @@
+{
+  "name": "homework_6",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ivan11925/homework_6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ivan11925/homework_6/issues"
+  },
+  "homepage": "https://github.com/Ivan11925/homework_6#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  }
+}
